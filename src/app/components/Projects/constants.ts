@@ -6,6 +6,7 @@ import {
   Liteflix,
   RepuestosRyO,
   GuessWho,
+  Mythbound,
 } from "@/assets/img";
 import {
   Next,
@@ -15,6 +16,7 @@ import {
   HTML as HTML5,
   Javascript,
   Typescript,
+  NodeJS,
 } from "@/assets/svg";
 import { Languages } from "@/lang";
 import { StaticImageData } from "next/image";
@@ -27,6 +29,7 @@ enum SkillsIconsEnum {
   HTML = HTML5,
   JAVASCRIPT = Javascript,
   TYPESCRIPT = Typescript,
+  NODE = NodeJS,
 }
 
 export type ProjectData = {
@@ -41,6 +44,24 @@ export type ProjectData = {
 };
 
 export const PROJECTS: ProjectData[] = [
+  {
+    title: "Mythbound",
+    image: Mythbound,
+    url: "https://mythbound.vercel.app/",
+    github: "https://github.com/NicolasArrastia/mythbound",
+    info: {
+      en: "A browser RPG I made for fun. You pick a class, explore zones and fight monsters in turn-based combat in online rooms. The Express server keeps those rooms in memory, so a restart wipes ongoing runs.",
+      es: "Un RPG para navegador que hice por diversión. Elegís una clase, explorás zonas y peleás contra monstruos por turnos en salas online. El servidor en Express guarda esas salas en memoria, así que un reinicio borra las partidas en curso.",
+    },
+    technologies: [
+      SkillsIconsEnum.REACT,
+      SkillsIconsEnum.TAILWIND,
+      SkillsIconsEnum.TYPESCRIPT,
+      SkillsIconsEnum.NODE,
+    ],
+    date: new Date(2026, 11),
+    isInProgress: true,
+  },
   {
     title: "Guess Who",
     image: GuessWho,

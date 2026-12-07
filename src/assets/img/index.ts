@@ -11,6 +11,7 @@ import WebPortfolio from "./projects/web-portfolio.png";
 import Liteflix from "./projects/liteflix.png";
 import RepuestosRyO from "./projects/RepuestosRyO.png";
 import GuessWho from "./projects/GuessWho.png";
+import Mythbound from "./projects/Mythbound.png";
 
 export {
   GreatWaveOfKanagawa,
@@ -25,4 +26,5 @@ export {
   Liteflix,
   RepuestosRyO,
   GuessWho,
+  Mythbound,
 };
