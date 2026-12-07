@@ -33,6 +33,8 @@ import PHP from "./skills/php.svg";
 import Redux from "./skills/redux.svg";
 import Scrum from "./skills/scrum.svg";
 import SQL from "./skills/sql.svg";
+import Docker from "./skills/docker.svg";
+import Linux from "./skills/linux.svg";
 
 export {
   // icons
@@ -71,4 +73,6 @@ export {
   Redux,
   Scrum,
   SQL,
+  Docker,
+  Linux,
 };

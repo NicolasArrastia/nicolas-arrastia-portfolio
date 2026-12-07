@@ -18,10 +18,11 @@ import {
   Vue,
   Star,
   Heart,
-  PHP,
   Redux,
   Scrum,
   SQL,
+  Docker,
+  Linux,
 } from "@/assets/svg";
 import { Languages } from "@/lang";
 import { StaticImageData } from "next/image";
@@ -90,11 +91,13 @@ const OTHER_SKILLS: SkillType[] = [
     className: "bg-blue-400",
   },
   { img: Scrum, name: "SCRUM" },
-];
-
-const LEARNING_SKILLS: SkillType[] = [
-  { img: PHP, name: "PHP", className: "bg-indigo-400" },
-  // { img: React, name: "React Native" },
+  { img: Docker, name: "Docker", className: "bg-blue-400" },
+  {
+    img: Linux,
+    name: "Linux",
+    miniIcons: [MiniIcons.FAVORITE],
+    className: "bg-neutral-300",
+  },
 ];
 
 export const SKILLS: {
@@ -104,5 +107,4 @@ export const SKILLS: {
   { title: { en: "Frontend", es: "Frontend" }, skills: FRONTEND_SKILLS },
   { title: { en: "Backend", es: "Backend" }, skills: BACKEND_SKILLS },
   { title: { en: "Others", es: "Otros" }, skills: OTHER_SKILLS },
-  { title: { en: "Learning", es: "Aprendiendo" }, skills: LEARNING_SKILLS },
 ];
