@@ -33,9 +33,9 @@ const LITEBOX: ExperienceType = {
 
 const FREELANCER: ExperienceType = {
   title: "Freelancer",
-  role: "Web Developer",
+  role: "Software Developer",
   startDate: new Date(2020, 9, 25),
-  endDate: new Date(2024, 6),
+  endDate: new Date(),
   achievements: {
     en: ["Worked on a hostel static page for a client in Argentina"],
     es: [
@@ -48,7 +48,7 @@ const EQUIPO_GURU: ExperienceType = {
   title: "Equipo Guru",
   role: "Web Developer",
   startDate: new Date(2025, 3, 5),
-  endDate: new Date(),
+  endDate: new Date(2025, 11, 31),
   achievements: {
     en: [],
     es: []
