@@ -40,7 +40,9 @@ The matcher deliberately skips `/_next`, `/api`, and anything with a file extens
 - `src/lang.json` — all UI copy, keyed `en` / `es` at the top level. Its shape is typed in `src/lang.ts`; adding a section means extending the `LangContent` type **and** both `en` and `es` branches.
 - Per-component `constants.ts` — the data records (`PROJECTS`, `SKILLS`, `EXPERIENCE`, `NAV_OPTIONS`, `PICTURES`). Localized fields there are `Record<Languages, string>`, not a lookup into `lang.json`. Don't move these into `lang.json`.
 
-Editing content is the most common task here; it should never require touching JSX.
+Editing content is the most common task here; it should never require touching JSX. Follow `WRITING_STYLE.md` before writing or rewriting any copy.
+
+**Every copy change or addition must be applied to both languages (`en` and `es`) in the same edit.** This covers `src/lang.json` and the localized `Record<Languages, string>` fields in component `constants.ts`. A change that lands in only one locale is incomplete.
 
 ## Assets must be registered
 
@@ -59,4 +61,4 @@ Editing content is the most common task here; it should never require touching J
 - `html { user-select: none }` and `scroll-behavior: smooth` are set globally in `globals.css`.
 - No environment variables are used anywhere; there is no `.env` requirement for local dev or deploy.
 - `date-fns` is used for date formatting in `JobExperience`; `ExperienceType.endDate` of `new Date()` means "current".
-- Deploys are Vercel auto-deploys from `main`. Commit directly to `main` with a short imperative, sentence-case message ("Add new work experience", "Fix title size"); no PR flow.
+- Deploys are Vercel auto-deploys from `main`. Commit directly to `main` with a short imperative, sentence-case message ("Add new work experience", "Fix title size"); no PR flow. Commit every completed change instead of leaving it uncommitted; group related files into one commit.
